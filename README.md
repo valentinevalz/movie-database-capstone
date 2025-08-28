@@ -1,23 +1,27 @@
-# 🎬 Movie Database Capstone
+# 🎬 Movie Database App
 
-This is my **Capstone Project (Part 3)** for the ALX Frontend program.  
-The goal of this project is to build a **Movie Database Web Application** where users can browse, search, and view details about movies.
+A React + Vite project to search and display movies using an external API.
 
 ---
 
-## 🚀 Project Setup
+## 🚀 Project Structure
+- `src/store/movieStore.js` → Zustand store for managing movie state
+- `src/components/MovieCard.jsx` → Displays individual movie details
+- `src/components/MovieList.jsx` → Lists all movies returned from API
+- `src/components/SearchBar.jsx` → Search input for fetching movies
 
-This project is built with:
+---
 
-- [Vite](https://vitejs.dev/) (React + fast development build tool)
-- [Tailwind CSS](https://tailwindcss.com/) (for styling)
-- PostCSS + Autoprefixer (for CSS transformations)
+## 📌 Week 4 Progress Log
+- ✅ Connected API with environment variables
+- ✅ Built `MovieCard`, `MovieList`, and `SearchBar`
+- ✅ Zustand store (`movieStore.js`) for state management
+- ✅ App renders movies dynamically (when valid API is provided)
 
-### Steps to Run Locally
+---
 
-1. Clone this repository:
-
-   ```bash
-   https://github.com/valentinevalz/movie-database-capstone.git
-   movie-database-capstone.git
-   cd movie-database-capstone
+## 🔜 Next Steps
+- Add pagination for results
+- Implement loading spinners + error states
+- Improve styling with Tailwind or CSS Modules
+- Write unit tests for components
