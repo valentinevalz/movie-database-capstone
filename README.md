@@ -25,3 +25,21 @@ A React + Vite project to search and display movies using an external API.
 - Implement loading spinners + error states
 - Improve styling with Tailwind or CSS Modules
 - Write unit tests for components
+
+
+## ✅ Current Features
+- Search movies via OMDb (env-based API key)
+- Results list with posters, title, year, type
+- Pagination (prev/next), showing total pages/results
+- Loading and error states
+- Clean, responsive UI with Tailwind
+
+## 🔧 Tech Stack
+- React + Vite
+- Zustand (global state)
+- Tailwind CSS
+- OMDb API
+
+## 🔐 Environment
+Create `.env` at project root:
+
